@@ -3,14 +3,14 @@ body {
     max-width: 700px;
     margin: 0 auto;
     padding: 20px;
-    background-color: #dbbaba;
+    background-color: #146ff7;
   }
    
   header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: white;
+    background: rgb(255, 255, 255);
     padding: 15px;
     border-radius: 8px;
   }
