@@ -17,11 +17,11 @@ body {
    
   nav a {
     text-decoration: none;
-    background: #ff5722;
+    background:olive;
     color: white;
     padding: 8px 14px;
     border-radius: 5px;
-    margin-left: 5px;
+    margin-left: 1px;
   }
    
   section {
